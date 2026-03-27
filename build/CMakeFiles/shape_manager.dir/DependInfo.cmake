@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/trevorwinger/Desktop/shape_project/main.cpp" "CMakeFiles/shape_manager.dir/main.cpp.o" "gcc" "CMakeFiles/shape_manager.dir/main.cpp.o.d"
+  "/home/student/CSC204/MVP/Archive-1/main.cpp" "CMakeFiles/shape_manager.dir/main.cpp.o" "gcc" "CMakeFiles/shape_manager.dir/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.
